@@ -1,0 +1,15 @@
+@import "navbar";
+@import "header";
+@import "section";
+@import "footer";
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: sans-serif;
+  background-color: #2B2B2B;
+  color: #ffffff;
+  font-family: "Work Sans", sans-serif;
+}
